@@ -1,0 +1,8 @@
+terraform.tfvars
+terraform.tfstate
+terraform.tfstate.backup
+.terraform/
+*.tfvars
+.terraform.lock.hcl
+terraform.exe
+LICENSE.txt
